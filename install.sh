@@ -50,9 +50,9 @@ python3 -m venv "${COFFEE_PREFIX}/Library/venv"
 ln -sf "${COFFEE_PREFIX}/Library/venv/bin/coffee" "${COFFEE_PREFIX}/bin/coffee"
 
 ohai "Tapping CoffeeBrewery/coffeebrewery-core and coffeebrewery-cask..."
-"${COFFEE_PREFIX}/bin/coffee" tap CoffeeBrewery/coffeebrewery-core https://gitlab.com
+"${COFFEE_PREFIX}/bin/coffee" tap CoffeeBrewery/coffeebrewery-core https://github.com/CoffeeBrewery1/coffeebrewery-core.git
 if [[ "$OS" == "Darwin" ]]; then
-  "${COFFEE_PREFIX}/bin/coffee" tap CoffeeBrewery/coffeebrewery-cask https://gitlab.com
+  "${COFFEE_PREFIX}/bin/coffee" tap CoffeeBrewery/coffeebrewery-cask https://github.com/CoffeeBrewery1/coffeebrewery-cask.git
 fi
 
 ohai "Installation successful!"
